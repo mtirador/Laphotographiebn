@@ -1,0 +1,26 @@
+# Drupal core y contrib
+/web/core
+/web/modules/contrib
+/web/themes/contrib
+/web/profiles/contrib
+/web/libraries
+/vendor
+
+# Files generados
+/web/sites/*/files
+/web/sites/*/private
+/web/sites/*/settings.local.php
+/web/sites/*/settings.ddev.php
+
+# Node modules
+node_modules/
+package-lock.json
+
+# DDEV
+/.ddev/db_snapshots
+/.ddev/.dbimageBuild
+/.ddev/.webimageBuild
+
+# Sistema
+.DS_Store
+*.log

@@ -1,0 +1,16 @@
+global-styling:
+  css:
+    theme:
+      css/style.css: {}
+  js:
+      src/js/script.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery
+
+fontawesome:
+  css:
+    theme:
+      libraries/fontawesome/css/all.min.css: {}
+  dependencies:
+    - core/drupal

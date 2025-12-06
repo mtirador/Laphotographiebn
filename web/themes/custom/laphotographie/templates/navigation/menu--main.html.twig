@@ -1,0 +1,18 @@
+<nav class="custom-navbar" role="navigation">
+  <div class="custom-navbar__logo">
+    <a href="{{ path('<front>') }}">
+      <img src="/{{ directory }}/media/logo_mostaza.svg" alt="Logo" class="custom-logo">
+    </a>
+  </div>
+
+  <ul class="custom-menu">
+    {% for item in items %}
+      <li class="custom-menu__item{% if item.in_active_trail %} is-active{% endif %}">
+        <a href="{{ item.url }}"
+           class="custom-menu__link{% if item.in_active_trail %} is-active{% endif %}">
+          {{ item.title }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>
